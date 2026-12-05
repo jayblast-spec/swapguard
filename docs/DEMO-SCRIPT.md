@@ -7,7 +7,8 @@ Record the terminal at a readable font size. Speak in your own words; this is a 
 0:55  Explain the WARN. Say what it was on the day you record (read the output, do not guess).
 1:15  Run the 5,000 SOL to BONK check. Show BLOCK, and that Jupiter's price impact and the Coingecko comparison agree.
 1:50  Show the MCP server. Run the Claude or Cursor config from the README, ask the agent to swap, and show it calling `check_swap` and obeying the verdict.
-2:20  Show `decisions.jsonl` and the report hash. Mention that nothing is signed and no key is held.
+2:10  Point at the pool reserve lines in the evidence table (they appear when a Coingecko key is set).
+2:25  Show `decisions.jsonl` and the report hash. Mention that nothing is signed and no key is held.
 2:40  Say where Coingecko and Solana are used, and what is not done yet (pool depth needs the key, no automatic execution).
 
 Upload to YouTube (unlisted is fine, it must open for anyone with the link), Loom or X.

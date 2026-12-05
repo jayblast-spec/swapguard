@@ -86,14 +86,15 @@ Every report and every text output carries a "Powered by CoinGecko API" line lin
 
 ## What was tested, and what was not
 
-Run on 5 December 2026 against live endpoints with no API key:
+First run on 5 December 2026 against live endpoints with no API key. A second run the same day used a Coingecko Analyst key against the Pro API (`COINGECKO_PLAN=pro`):
 
-- SOL to USDC, 1 and 2 SOL: WARN on the day, because SOL had moved about 20% in 24h. The gap to market was roughly 10 to 50 bps across runs, which is inside the default limit.
-- SOL to BONK, 5,000 SOL: blocked. Jupiter reported about 3,630 bps of price impact and the Coingecko comparison independently showed about 3,670 bps, so the two checks agree.
-- The MCP server was driven by hand over stdio for `initialize`, `tools/list` and `tools/call`.
+- SOL to USDC, 1 and 2 SOL: WARN on the day, because SOL had moved about 16% in 24h (about 20% in the earlier keyless run). The gap to market was roughly 20 to 50 bps across runs, inside the default 100 bps limit.
+- SOL to BONK, 5,000 SOL: blocked. With the key, Jupiter reported about 3,633 bps of price impact and the Coingecko comparison independently showed about 3,638 bps, so the two checks agree. The pool-depth check also warned: the trade was about 164% of the deepest BONK pool's reserve.
+- Pool depth: with the key, `GET /onchain/networks/solana/tokens/{mint}/pools` returned usable reserves. On the 1 SOL to USDC check the report listed deepest-pool reserves of about $1.78B for SOL and $9.83B for USDC, and `limitations` was empty. Without a key the same calls return 401 and the report notes that the pool checks were skipped.
+- The MCP server was driven by hand over stdio for `initialize`, `tools/list` and `tools/call`. `watch --once` against `intents.example.json` also ran with the key.
 - 13 unit tests pass (`npm test`).
 
-Not tested: the pool-depth checks. Coingecko's onchain endpoints refused keyless requests with a 401, and I wrote that code against Coingecko's documented response shape for the pools endpoint. It degrades to a note in `limitations` if the call is refused, but treat it as unverified until it has run with a key.
+Blank `SOLANA_RPC_URL` or `JUPITER_API_URL` values, the kind `.env.example` leaves empty, are now treated as unset so the public defaults still apply.
 
 Limits worth knowing about. Coingecko prices are aggregated and can lag a fast market, which is why the stale-price and 24h-move checks exist. A WARN is a prompt to look, not proof of a problem. A clean ALLOW does not mean a token is safe to hold, only that this quote is close to the market. swapguard does not give financial advice and does not execute trades.
 

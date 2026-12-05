@@ -13,7 +13,11 @@ export interface MintInfo {
   extensions: string[];
 }
 
-const RPC = () => process.env.SOLANA_RPC_URL ?? "https://api.mainnet-beta.solana.com";
+const envOr = (name: string, fallback: string) => {
+  const v = process.env[name];
+  return v && v.trim() ? v.trim() : fallback;
+};
+const RPC = () => envOr("SOLANA_RPC_URL", "https://api.mainnet-beta.solana.com");
 
 /** Reads the mint account straight from Solana: decimals, supply, and whether anyone can still mint or freeze. */
 export async function getMintInfo(mint: string): Promise<{ info: MintInfo; source: Fetched<unknown> }> {
@@ -53,7 +57,7 @@ export interface JupQuote {
   [k: string]: unknown;
 }
 
-const JUP = () => process.env.JUPITER_API_URL ?? "https://lite-api.jup.ag";
+const JUP = () => envOr("JUPITER_API_URL", "https://lite-api.jup.ag");
 
 export async function getQuote(inputMint: string, outputMint: string, amountRaw: bigint, slippageBps: number) {
   const qs = new URLSearchParams({ inputMint, outputMint, amount: amountRaw.toString(), slippageBps: String(slippageBps) });

@@ -1,23 +1,24 @@
 Verdict: WARN
 Swap: 1 of So11111111111111111111111111111111111111112 -> EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v (slippage 50 bps)
-Trade value at market: $55.10   quote: 55.224183   market-implied: 55.134790
-Shortfall vs market: -16.2 bps   price impact: 0.0 bps   route: Meteora DLMM 100%
-  [warn] VOLATILE_24H: The input token moved -20.1% in 24h, so a price taken a minute ago may already be off.  (evidence: change24h_in)
-  note: Pool depth checks were skipped. Coingecko's onchain endpoints need an API key and none was usable.
+Trade value at market: $55.26   quote: 55.029425   market-implied: 55.282445
+Shortfall vs market: 45.8 bps   price impact: 4.6 bps   route: Raydium 100%
+  [warn] VOLATILE_24H: The input token moved -16.1% in 24h, so a price taken a minute ago may already be off.  (evidence: change24h_in)
 Evidence:
-  price_in               55.1                     coingecko @ 2026-12-05T01:46:06.432Z
-  price_out              0.999369                 coingecko @ 2026-12-05T01:46:06.637Z
-  change24h_in           -20.071776194494152      coingecko @ 2026-12-05T01:46:06.432Z
-  change24h_out          0.02964521821252414      coingecko @ 2026-12-05T01:46:06.637Z
-  vol24h_in              696928593.5393453        coingecko @ 2026-12-05T01:46:06.432Z
-  vol24h_out             34417700367.99383        coingecko @ 2026-12-05T01:46:06.637Z
-  price_age_in           2026-12-05T01:45:52.000Z coingecko @ 2026-12-05T01:46:06.432Z
-  price_age_out          2026-12-05T01:45:52.000Z coingecko @ 2026-12-05T01:46:06.637Z
-  quote_out              55.224183                jupiter @ 2026-12-05T01:46:06.946Z
-  price_impact           0                        jupiter @ 2026-12-05T01:46:06.946Z
-  fair_out               55.134790052523144       computed
-  trade_value            55.1                     computed
-  out_mint_authority     BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG solana-rpc @ 2026-12-05T01:46:06.261Z
-  out_freeze_authority   7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar solana-rpc @ 2026-12-05T01:46:06.261Z
-  out_program            spl-token                solana-rpc @ 2026-12-05T01:46:06.261Z
+  price_in               55.26                    coingecko @ 2026-12-05T14:06:06.491Z
+  price_out              0.999594                 coingecko @ 2026-12-05T14:06:06.491Z
+  change24h_in           -16.10147944002977       coingecko @ 2026-12-05T14:06:06.491Z
+  change24h_out          0.04742995867469368      coingecko @ 2026-12-05T14:06:06.491Z
+  vol24h_in              725172504.9557382        coingecko @ 2026-12-05T14:06:06.491Z
+  vol24h_out             39304868668.33706        coingecko @ 2026-12-05T14:06:06.491Z
+  price_age_in           2026-12-05T14:05:11.000Z coingecko @ 2026-12-05T14:06:06.491Z
+  price_age_out          2026-12-05T14:05:36.000Z coingecko @ 2026-12-05T14:06:06.491Z
+  quote_out              55.029425                jupiter @ 2026-12-05T14:06:06.995Z
+  price_impact           4.559048506240793        jupiter @ 2026-12-05T14:06:06.995Z
+  fair_out               55.282444672537046       computed
+  trade_value            55.26                    computed
+  out_mint_authority     BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG solana-rpc @ 2026-12-05T14:06:06.436Z
+  out_freeze_authority   7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar solana-rpc @ 2026-12-05T14:06:06.436Z
+  out_program            spl-token                solana-rpc @ 2026-12-05T14:06:06.436Z
+  pool_reserve_in        1784079764.6061          coingecko @ 2026-12-05T14:06:07.014Z
+  pool_reserve_out       9829804695.6525          coingecko @ 2026-12-05T14:06:07.033Z
 Powered by CoinGecko API (https://www.coingecko.com/en/api). Quotes by Jupiter. Mint data read from Solana.
