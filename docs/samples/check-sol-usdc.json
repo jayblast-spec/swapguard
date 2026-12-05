@@ -1,0 +1,167 @@
+{
+  "checkedAt": "2026-12-05T01:46:08.234Z",
+  "request": {
+    "inputMint": "So11111111111111111111111111111111111111112",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "amount": "1",
+    "slippageBps": 50
+  },
+  "policy": {
+    "maxDeviationBps": 100,
+    "maxPriceImpactBps": 100,
+    "maxShareOf24hVolume": 0.01,
+    "maxShareOfPoolReserve": 0.01,
+    "minPoolReserveUsd": 100000,
+    "maxPriceAgeSeconds": 600,
+    "maxAbs24hChangePct": 15,
+    "trustedMints": [
+      "So11111111111111111111111111111111111111112",
+      "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+    ]
+  },
+  "verdict": "WARN",
+  "reasons": [
+    {
+      "level": "warn",
+      "code": "VOLATILE_24H",
+      "message": "The input token moved -20.1% in 24h, so a price taken a minute ago may already be off.",
+      "evidence": [
+        "change24h_in"
+      ]
+    }
+  ],
+  "numbers": {
+    "tradeValueUsd": 55.1,
+    "fairAmountOut": 55.134790052523144,
+    "quotedAmountOut": 55.248563,
+    "shortfallBps": -20.635418647367604,
+    "priceImpactBps": 0.8092659843279921
+  },
+  "route": [
+    "Meteora DLMM 100%"
+  ],
+  "evidence": [
+    {
+      "id": "price_in",
+      "label": "Input token price (USD)",
+      "value": 55.1,
+      "source": "coingecko",
+      "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=So11111111111111111111111111111111111111112&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "fetchedAt": "2026-12-05T01:46:07.739Z"
+    },
+    {
+      "id": "price_out",
+      "label": "Output token price (USD)",
+      "value": 0.999369,
+      "source": "coingecko",
+      "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "fetchedAt": "2026-12-05T01:46:07.758Z"
+    },
+    {
+      "id": "change24h_in",
+      "label": "Input token 24h change (%)",
+      "value": -20.071776194494152,
+      "source": "coingecko",
+      "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=So11111111111111111111111111111111111111112&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "fetchedAt": "2026-12-05T01:46:07.739Z"
+    },
+    {
+      "id": "change24h_out",
+      "label": "Output token 24h change (%)",
+      "value": 0.02964521821252414,
+      "source": "coingecko",
+      "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "fetchedAt": "2026-12-05T01:46:07.758Z"
+    },
+    {
+      "id": "vol24h_in",
+      "label": "Input token 24h volume (USD)",
+      "value": 696928593.5393453,
+      "source": "coingecko",
+      "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=So11111111111111111111111111111111111111112&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "fetchedAt": "2026-12-05T01:46:07.739Z"
+    },
+    {
+      "id": "vol24h_out",
+      "label": "Output token 24h volume (USD)",
+      "value": 34417700367.99383,
+      "source": "coingecko",
+      "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "fetchedAt": "2026-12-05T01:46:07.758Z"
+    },
+    {
+      "id": "price_age_in",
+      "label": "Input price last updated",
+      "value": "2026-12-05T01:45:52.000Z",
+      "source": "coingecko",
+      "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=So11111111111111111111111111111111111111112&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "fetchedAt": "2026-12-05T01:46:07.739Z"
+    },
+    {
+      "id": "price_age_out",
+      "label": "Output price last updated",
+      "value": "2026-12-05T01:45:52.000Z",
+      "source": "coingecko",
+      "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&vs_currencies=usd&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true",
+      "fetchedAt": "2026-12-05T01:46:07.758Z"
+    },
+    {
+      "id": "quote_out",
+      "label": "Quoted output amount (output token units)",
+      "value": 55.248563,
+      "source": "jupiter",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=So11111111111111111111111111111111111111112&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1000000000&slippageBps=50",
+      "fetchedAt": "2026-12-05T01:46:08.233Z"
+    },
+    {
+      "id": "price_impact",
+      "label": "Jupiter price impact (bps)",
+      "value": 0.8092659843279921,
+      "source": "jupiter",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=So11111111111111111111111111111111111111112&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1000000000&slippageBps=50",
+      "fetchedAt": "2026-12-05T01:46:08.233Z"
+    },
+    {
+      "id": "fair_out",
+      "label": "Output implied by market prices (output token units)",
+      "value": 55.134790052523144,
+      "source": "computed"
+    },
+    {
+      "id": "trade_value",
+      "label": "Trade value at market price (USD)",
+      "value": 55.1,
+      "source": "computed"
+    },
+    {
+      "id": "out_mint_authority",
+      "label": "Output mint authority",
+      "value": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+      "source": "solana-rpc",
+      "url": "https://api.mainnet-beta.solana.com",
+      "fetchedAt": "2026-12-05T01:46:07.683Z"
+    },
+    {
+      "id": "out_freeze_authority",
+      "label": "Output freeze authority",
+      "value": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+      "source": "solana-rpc",
+      "url": "https://api.mainnet-beta.solana.com",
+      "fetchedAt": "2026-12-05T01:46:07.683Z"
+    },
+    {
+      "id": "out_program",
+      "label": "Output token program",
+      "value": "spl-token",
+      "source": "solana-rpc",
+      "url": "https://api.mainnet-beta.solana.com",
+      "fetchedAt": "2026-12-05T01:46:07.683Z"
+    }
+  ],
+  "coingeckoPlan": "keyless",
+  "limitations": [
+    "Pool depth checks were skipped. Coingecko's onchain endpoints need an API key and none was usable."
+  ],
+  "attribution": "Powered by CoinGecko API (https://www.coingecko.com/en/api). Quotes by Jupiter. Mint data read from Solana."
+}

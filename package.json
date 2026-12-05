@@ -1,0 +1,16 @@
+{
+  "name": "swapguard",
+  "version": "0.1.0",
+  "description": "A pre-trade price check for Solana agents. Compares a Jupiter swap quote with CoinGecko market data and returns allow, warn or block, with the source of every figure.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "bin": { "swapguard": "src/cli.ts" },
+  "scripts": {
+    "check": "node src/cli.ts check",
+    "mcp": "node src/mcp.ts",
+    "watch": "node src/cli.ts watch intents.example.json",
+    "test": "node --test test/*.test.ts"
+  },
+  "keywords": ["solana", "coingecko", "jupiter", "mcp", "agents"]
+}

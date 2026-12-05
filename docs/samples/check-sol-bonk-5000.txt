@@ -1,0 +1,26 @@
+Verdict: BLOCK
+Swap: 5000 of So11111111111111111111111111111111111111112 -> DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 (slippage 50 bps)
+Trade value at market: $275500.00   quote: 105834663876.86295   market-implied: 166969696969.696960
+Shortfall vs market: 3661.4 bps   price impact: 3670.6 bps   route: Bonkswap 12% + Whirlpool 9% + BisonFi 79% + Meteora DLMM 100%
+  [block] QUOTE_BELOW_MARKET: The quote returns 3661.4 bps less than Coingecko's market price implies. The limit is 100 bps.  (evidence: quote_out, fair_out, price_in, price_out)
+  [block] PRICE_IMPACT: Jupiter reports 3670.6 bps of price impact. The limit is 100 bps.  (evidence: price_impact)
+  [warn] VOLATILE_24H: The input token moved -20.1% in 24h, so a price taken a minute ago may already be off.  (evidence: change24h_in)
+  [warn] VOLATILE_24H: The output token moved -20.3% in 24h, so a price taken a minute ago may already be off.  (evidence: change24h_out)
+  note: Pool depth checks were skipped. Coingecko's onchain endpoints need an API key and none was usable.
+Evidence:
+  price_in               55.1                     coingecko @ 2026-12-05T01:46:08.950Z
+  price_out              0.00000165               coingecko @ 2026-12-05T01:46:09.105Z
+  change24h_in           -20.071776194494152      coingecko @ 2026-12-05T01:46:08.950Z
+  change24h_out          -20.34884228304691       coingecko @ 2026-12-05T01:46:09.105Z
+  vol24h_in              696928593.5393453        coingecko @ 2026-12-05T01:46:08.950Z
+  vol24h_out             31213781.976314414       coingecko @ 2026-12-05T01:46:09.105Z
+  price_age_in           2026-12-05T01:45:52.000Z coingecko @ 2026-12-05T01:46:08.950Z
+  price_age_out          2026-12-05T01:45:52.000Z coingecko @ 2026-12-05T01:46:09.105Z
+  quote_out              105834663876.86295       jupiter @ 2026-12-05T01:46:09.447Z
+  price_impact           3670.5591645374293       jupiter @ 2026-12-05T01:46:09.447Z
+  fair_out               166969696969.69696       computed
+  trade_value            275500                   computed
+  out_mint_authority     null                     solana-rpc @ 2026-12-05T01:46:08.796Z
+  out_freeze_authority   null                     solana-rpc @ 2026-12-05T01:46:08.796Z
+  out_program            spl-token                solana-rpc @ 2026-12-05T01:46:08.796Z
+Powered by CoinGecko API (https://www.coingecko.com/en/api). Quotes by Jupiter. Mint data read from Solana.

@@ -1,0 +1,16 @@
+✔ toRaw and fromRaw handle decimals exactly (0.998402ms)
+✔ a quote within 20 bps of market is allowed (0.359183ms)
+✔ a quote 3% under market is blocked (0.213964ms)
+✔ high price impact blocks even when the market gap is small (0.116705ms)
+✔ a quote far above market warns instead of celebrating (0.121473ms)
+✔ stale price warns (0.130451ms)
+✔ trade that is large against 24h volume warns (0.113605ms)
+✔ live mint and freeze authority on an untrusted output token warn (0.099809ms)
+✔ trusted mints are not flagged for authorities (0.107987ms)
+✔ token-2022 extensions warn (0.210808ms)
+✔ thin pool warns and a big share of the pool warns (10.096923ms)
+✔ every evidence id a reason points to is one the report builds (0.211436ms)
+✔ mcp server lists its tool and rejects unknown ones (1205.485924ms)
+ℹ tests 13
+ℹ pass 13
+ℹ fail 0

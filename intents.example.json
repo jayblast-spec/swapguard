@@ -1,0 +1,4 @@
+[
+  { "name": "1 SOL to USDC", "inputMint": "SOL", "outputMint": "USDC", "amount": "1" },
+  { "name": "5 SOL to BONK", "inputMint": "SOL", "outputMint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263", "amount": "5" }
+]
